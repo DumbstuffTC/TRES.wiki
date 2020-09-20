@@ -5,7 +5,7 @@ It is fairly harmful
 # Payloads
 
 ## You Are An Idiot
-A payload, that sends you to [a mirror of youareanidiot](https://youareanidiot.cc)\n
+A payload, that sends you to [a mirror of youareanidiot](https://youareanidiot.cc)
 ## Error boxes
 Name says it all
 ## Command spam
